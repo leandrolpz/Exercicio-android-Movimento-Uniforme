@@ -1,0 +1,30 @@
+# Project-wide ignore rules
+*.iml
+.gradle
+/local.properties
+/.idea/caches
+/.idea/libraries
+/.idea/modules.xml
+/.idea/workspace.xml
+/.idea/navEditor.xml
+/.idea/assetWizardSettings.xml
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+
+# Module-specific ignore rules
+/app/build
+/*.jks
+/*.p12
+/*.keystore
+/google-services.json
+
+# Android Studio internal files
+.idea/
+*.iws
+*.ipr
+
+# Secrets
+/local.properties
